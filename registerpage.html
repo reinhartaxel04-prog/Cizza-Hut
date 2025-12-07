@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <script src="jquery-3.6.0.min.js"></script>
+    <title>cizzahut register</title>
+    
+</head>
+<body>
+    <header>
+        <h1>Welcome to Cizza Huts</h1>
+        <nav class="navMenu">
+            <img class="icon" src="assets/cizzaHut-removebg-preview.png" alt="Cizza Hut">
+            <a class="homeBtn" href="homepage.html">Home</a>
+            <div class="dropdown">
+                <a href="#" class="dropbtn">Menu</a>
+                <div class="dropdown-content">
+                    <a href="foodpage.html">Pizza</a>
+                    <a href="drinkpage.html">Drinks</a>
+                </div>
+            </div>
+            <a class="promoBtn" href="promopage.html">Promo</a>
+            <a class="register" href="registerpage.html">Register</a>
+        </nav>
+    </header>
+    <main>
+    <div class="container">
+        <h2>register</h2>
+        <form id="registerForm"></form>
+        <div class="form-group">
+        <label for="username">username</label>
+        <input type="text" name="username" id="username"required>
+        </div>
+        <div class="form-group">
+        <label type="email">email</label>
+        <input type="text" name="email" id="email" required>
+        </div>
+        <div class="form-group">
+        <label type="password">password</label>
+        <input type="password" name="password" id="password" required>
+        </div>
+        <div class="form-group">
+        <label type="confirmpassword">confirm password</label>
+        <input type="password" name="confirmpassword" id="confirmpassword" required>
+        </div>
+        <div class="form-group">
+        <label type="dateofbirth">dateofbirth</label>
+        <input type="date" name="dateofbirth" id="dateofbirth" required>
+        </div>
+        <div class="form-group">
+        <label type="address">address</label>
+        <input type="text" name="address" id="address" required>
+        </div>
+        <div class="form-group">
+        <label type="nationality">nationality</label>
+        <input type="text" name="nationality" id="nationality" required>
+        </div>
+        <div class="form-group">
+        <input type="checkbox" name="agreement" id="agreement" required>
+        <label type="agreement">I agree to the <a href="#"> terms and the conditions</a></label>
+        </div>
+            <button type="submit">Register</button>
+    
+    </form>
+    <p id="message"></p>
+    </div>
+    <script src="index.js"></script>
+    </main>
+    <footer>
+        <p>&copy; 2024 Cizza Huts. All rights reserved.</p>
+    </footer>
+</body>
+</html>
